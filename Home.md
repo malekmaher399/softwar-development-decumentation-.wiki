@@ -1,4 +1,3 @@
- 
 ### Heading 
 |Col1|Col2|Col3|
 ---|---|---
